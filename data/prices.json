@@ -1,471 +1,471 @@
 {
-  "updatedAt": "2026-12-08T19:25:53+00:00",
+  "updatedAt": "2026-12-09T22:14:31+00:00",
   "fetched": 116,
   "total": 116,
   "prices": {
     "031210": {
-      "price": 40000.0,
-      "dayChangePct": 3.9
+      "price": 39900.0,
+      "dayChangePct": -0.37
     },
     "044990": {
-      "price": 10470.0,
-      "dayChangePct": 3.87
+      "price": 10460.0,
+      "dayChangePct": 0.1
     },
     "061090": {
-      "price": 28400.0,
-      "dayChangePct": 1.61
+      "price": 27950.0,
+      "dayChangePct": -1.41
     },
     "064400": {
-      "price": 89800.0,
-      "dayChangePct": 4.42
+      "price": 91200.0,
+      "dayChangePct": 1.45
     },
     "081180": {
-      "price": 4960.0,
-      "dayChangePct": 0.0
+      "price": 4990.0,
+      "dayChangePct": 0.1
     },
     "096250": {
-      "price": 6740.0,
-      "dayChangePct": 16.41
+      "price": 6360.0,
+      "dayChangePct": -4.93
     },
     "098070": {
-      "price": 15200.0,
-      "dayChangePct": 3.68
+      "price": 15060.0,
+      "dayChangePct": -0.66
     },
     "125490": {
-      "price": 11930.0,
-      "dayChangePct": 0.68
+      "price": 12200.0,
+      "dayChangePct": 2.01
     },
     "136150": {
-      "price": 6670.0,
-      "dayChangePct": 2.77
+      "price": 6790.0,
+      "dayChangePct": 3.66
     },
     "153890": {
-      "price": 6460.0,
-      "dayChangePct": 4.36
+      "price": 6700.0,
+      "dayChangePct": 4.52
     },
     "163280": {
-      "price": 3825.0,
-      "dayChangePct": 0.66
+      "price": 3690.0,
+      "dayChangePct": -3.66
     },
     "209640": {
-      "price": 3870.0,
-      "dayChangePct": 0.52
+      "price": 3760.0,
+      "dayChangePct": -2.46
     },
     "212710": {
-      "price": 3900.0,
-      "dayChangePct": 6.85
+      "price": 3805.0,
+      "dayChangePct": -1.17
     },
     "217590": {
-      "price": 9600.0,
-      "dayChangePct": 2.24
+      "price": 9170.0,
+      "dayChangePct": -4.78
     },
     "226590": {
-      "price": 9400.0,
-      "dayChangePct": 5.15
+      "price": 9520.0,
+      "dayChangePct": 0.0
     },
     "234030": {
-      "price": 2640.0,
-      "dayChangePct": 2.33
+      "price": 2600.0,
+      "dayChangePct": -1.14
     },
     "240550": {
-      "price": 6110.0,
-      "dayChangePct": 0.99
+      "price": 6670.0,
+      "dayChangePct": 7.93
     },
     "261520": {
-      "price": 4550.0,
-      "dayChangePct": 4.6
+      "price": 4640.0,
+      "dayChangePct": 4.98
     },
     "282620": {
-      "price": 11990.0,
-      "dayChangePct": 1.7
+      "price": 11730.0,
+      "dayChangePct": -1.59
     },
     "287840": {
-      "price": 14000.0,
-      "dayChangePct": 2.79
+      "price": 13850.0,
+      "dayChangePct": -3.82
     },
     "289930": {
-      "price": 6620.0,
-      "dayChangePct": 4.42
+      "price": 6480.0,
+      "dayChangePct": 0.0
     },
     "303810": {
-      "price": 1658.0,
-      "dayChangePct": 1.53
+      "price": 1660.0,
+      "dayChangePct": 0.67
     },
     "308430": {
-      "price": 13200.0,
-      "dayChangePct": 0.76
+      "price": 13230.0,
+      "dayChangePct": -0.15
     },
     "309710": {
       "price": 21000.0,
       "dayChangePct": 0.0
     },
     "317450": {
-      "price": 42400.0,
-      "dayChangePct": 1.44
+      "price": 42600.0,
+      "dayChangePct": 0.35
     },
     "318060": {
-      "price": 9180.0,
-      "dayChangePct": 3.38
+      "price": 9350.0,
+      "dayChangePct": 1.19
     },
     "331740": {
-      "price": 8340.0,
-      "dayChangePct": 8.31
+      "price": 7860.0,
+      "dayChangePct": -5.64
     },
     "336680": {
       "price": 2400.0,
-      "dayChangePct": -0.21
+      "dayChangePct": 0.0
     },
     "340450": {
-      "price": 9700.0,
-      "dayChangePct": 3.52
+      "price": 9470.0,
+      "dayChangePct": -2.27
     },
     "365660": {
-      "price": 2335.0,
-      "dayChangePct": 2.19
+      "price": 2260.0,
+      "dayChangePct": -2.38
     },
     "373160": {
-      "price": 2355.0,
-      "dayChangePct": 0.43
+      "price": 2390.0,
+      "dayChangePct": 1.49
     },
     "376270": {
-      "price": 27550.0,
-      "dayChangePct": -4.51
+      "price": 26750.0,
+      "dayChangePct": -1.29
     },
     "376900": {
-      "price": 22700.0,
-      "dayChangePct": 1.11
+      "price": 21750.0,
+      "dayChangePct": -3.76
     },
     "380550": {
-      "price": 6100.0,
-      "dayChangePct": -0.81
+      "price": 6040.0,
+      "dayChangePct": -1.79
     },
     "381620": {
-      "price": 7400.0,
-      "dayChangePct": 3.64
+      "price": 7720.0,
+      "dayChangePct": 4.18
     },
     "387570": {
-      "price": 4550.0,
-      "dayChangePct": -3.7
+      "price": 4650.0,
+      "dayChangePct": 2.31
     },
     "387690": {
-      "price": 9060.0,
-      "dayChangePct": 1.57
+      "price": 9030.0,
+      "dayChangePct": -0.11
     },
     "388210": {
-      "price": 42850.0,
-      "dayChangePct": 7.39
+      "price": 43600.0,
+      "dayChangePct": 1.87
     },
     "388610": {
-      "price": 5230.0,
-      "dayChangePct": 3.77
+      "price": 5110.0,
+      "dayChangePct": -1.54
     },
     "393970": {
       "price": 2825.0,
       "dayChangePct": 0.0
     },
     "394800": {
-      "price": 8220.0,
-      "dayChangePct": 8.3
+      "price": 8320.0,
+      "dayChangePct": 0.85
     },
     "403850": {
-      "price": 10900.0,
-      "dayChangePct": 3.02
+      "price": 10980.0,
+      "dayChangePct": 1.76
     },
     "413390": {
-      "price": 5650.0,
-      "dayChangePct": 5.41
+      "price": 5620.0,
+      "dayChangePct": 0.0
     },
     "424870": {
-      "price": 2665.0,
-      "dayChangePct": 3.5
+      "price": 2625.0,
+      "dayChangePct": -1.87
     },
     "439260": {
-      "price": 39200.0,
-      "dayChangePct": 3.57
+      "price": 39650.0,
+      "dayChangePct": 0.89
     },
     "444530": {
-      "price": 3190.0,
-      "dayChangePct": -3.33
+      "price": 3310.0,
+      "dayChangePct": 0.46
     },
     "448900": {
-      "price": 57800.0,
-      "dayChangePct": 4.71
+      "price": 59100.0,
+      "dayChangePct": 2.07
     },
     "450950": {
-      "price": 4820.0,
-      "dayChangePct": -0.72
+      "price": 4835.0,
+      "dayChangePct": -0.92
     },
     "452450": {
-      "price": 5190.0,
-      "dayChangePct": 2.77
+      "price": 5270.0,
+      "dayChangePct": 0.57
     },
     "456160": {
-      "price": 50400.0,
-      "dayChangePct": 3.49
+      "price": 49450.0,
+      "dayChangePct": -3.04
     },
     "457370": {
-      "price": 6440.0,
-      "dayChangePct": 2.55
+      "price": 6370.0,
+      "dayChangePct": -0.78
     },
     "458650": {
-      "price": 6160.0,
-      "dayChangePct": 1.65
+      "price": 6260.0,
+      "dayChangePct": 1.62
     },
     "459100": {
-      "price": 3945.0,
-      "dayChangePct": 0.13
+      "price": 3950.0,
+      "dayChangePct": 1.28
     },
     "459510": {
-      "price": 12210.0,
-      "dayChangePct": 5.26
+      "price": 12510.0,
+      "dayChangePct": 2.88
     },
     "462860": {
       "price": 2115.0,
-      "dayChangePct": 0.48
+      "dayChangePct": 1.68
     },
     "462980": {
-      "price": 1204.0,
-      "dayChangePct": 1.6
+      "price": 1214.0,
+      "dayChangePct": 1.17
     },
     "463020": {
-      "price": 5470.0,
-      "dayChangePct": -0.55
+      "price": 5330.0,
+      "dayChangePct": -3.09
     },
     "463480": {
-      "price": 2760.0,
-      "dayChangePct": 2.22
+      "price": 2620.0,
+      "dayChangePct": -2.24
     },
     "464490": {
-      "price": 4100.0,
-      "dayChangePct": -2.38
+      "price": 4275.0,
+      "dayChangePct": 3.64
     },
     "464500": {
-      "price": 1401.0,
-      "dayChangePct": -0.57
+      "price": 1396.0,
+      "dayChangePct": -1.06
     },
     "464580": {
-      "price": 1117.0,
-      "dayChangePct": -1.59
+      "price": 1132.0,
+      "dayChangePct": 0.18
     },
     "465480": {
-      "price": 6270.0,
-      "dayChangePct": 29.95
+      "price": 6460.0,
+      "dayChangePct": 3.03
     },
     "466100": {
-      "price": 24400.0,
-      "dayChangePct": 7.25
+      "price": 26000.0,
+      "dayChangePct": 7.66
     },
     "466410": {
-      "price": 7830.0,
-      "dayChangePct": 0.51
+      "price": 7740.0,
+      "dayChangePct": 0.65
     },
     "468530": {
-      "price": 63300.0,
-      "dayChangePct": 7.84
+      "price": 69100.0,
+      "dayChangePct": 8.99
     },
     "469610": {
-      "price": 11750.0,
-      "dayChangePct": 5.57
+      "price": 11820.0,
+      "dayChangePct": -0.59
     },
     "473980": {
-      "price": 12120.0,
-      "dayChangePct": 2.71
+      "price": 12230.0,
+      "dayChangePct": 0.74
     },
     "474170": {
-      "price": 5180.0,
-      "dayChangePct": 3.6
+      "price": 5150.0,
+      "dayChangePct": 0.59
     },
     "474650": {
-      "price": 16540.0,
-      "dayChangePct": 2.73
-    },
-    "475040": {
-      "price": 2380.0,
-      "dayChangePct": 3.7
-    },
-    "475230": {
-      "price": 7750.0,
-      "dayChangePct": 1.57
-    },
-    "475400": {
-      "price": 21200.0,
-      "dayChangePct": 3.92
-    },
-    "475430": {
-      "price": 3890.0,
-      "dayChangePct": 1.3
-    },
-    "475460": {
-      "price": 1857.0,
-      "dayChangePct": 2.15
-    },
-    "475560": {
-      "price": 14080.0,
-      "dayChangePct": 1.29
-    },
-    "475580": {
-      "price": 5850.0,
-      "dayChangePct": 2.63
-    },
-    "475660": {
-      "price": 2355.0,
-      "dayChangePct": 0.43
-    },
-    "475830": {
-      "price": 16760.0,
-      "dayChangePct": 2.51
-    },
-    "475960": {
-      "price": 28050.0,
-      "dayChangePct": 13.1
-    },
-    "476040": {
-      "price": 6530.0,
-      "dayChangePct": 4.82
-    },
-    "476830": {
-      "price": 30250.0,
-      "dayChangePct": 6.51
-    },
-    "478340": {
-      "price": 9040.0,
-      "dayChangePct": 1.8
-    },
-    "479960": {
-      "price": 5770.0,
-      "dayChangePct": -0.52
-    },
-    "480370": {
-      "price": 1653.0,
-      "dayChangePct": 3.18
-    },
-    "481070": {
-      "price": 12290.0,
-      "dayChangePct": 5.95
-    },
-    "482630": {
-      "price": 9030.0,
-      "dayChangePct": 3.91
-    },
-    "483650": {
-      "price": 133000.0,
-      "dayChangePct": -0.15
-    },
-    "484120": {
-      "price": 17130.0,
-      "dayChangePct": 6.4
-    },
-    "484590": {
-      "price": 5300.0,
+      "price": 16660.0,
       "dayChangePct": 1.15
     },
-    "484810": {
-      "price": 9320.0,
-      "dayChangePct": 3.44
+    "475040": {
+      "price": 2325.0,
+      "dayChangePct": -1.9
     },
-    "486990": {
-      "price": 14760.0,
-      "dayChangePct": 7.19
+    "475230": {
+      "price": 7090.0,
+      "dayChangePct": -7.32
     },
-    "488280": {
-      "price": 12880.0,
-      "dayChangePct": -3.95
+    "475400": {
+      "price": 24000.0,
+      "dayChangePct": 13.48
     },
-    "488900": {
-      "price": 8860.0,
-      "dayChangePct": 0.91
+    "475430": {
+      "price": 3885.0,
+      "dayChangePct": 0.65
     },
-    "489460": {
-      "price": 18700.0,
-      "dayChangePct": 0.05
+    "475460": {
+      "price": 1909.0,
+      "dayChangePct": 3.3
     },
-    "489500": {
-      "price": 21200.0,
-      "dayChangePct": 0.71
+    "475560": {
+      "price": 14060.0,
+      "dayChangePct": -0.07
     },
-    "491000": {
-      "price": 47750.0,
-      "dayChangePct": 3.13
+    "475580": {
+      "price": 6020.0,
+      "dayChangePct": 1.18
     },
-    "493790": {
-      "price": 2025.0,
+    "475660": {
+      "price": 2305.0,
+      "dayChangePct": -1.07
+    },
+    "475830": {
+      "price": 16160.0,
+      "dayChangePct": -4.77
+    },
+    "475960": {
+      "price": 27250.0,
+      "dayChangePct": -4.39
+    },
+    "476040": {
+      "price": 6450.0,
+      "dayChangePct": 1.57
+    },
+    "476830": {
+      "price": 29300.0,
+      "dayChangePct": -3.46
+    },
+    "478340": {
+      "price": 9100.0,
+      "dayChangePct": 1.11
+    },
+    "479960": {
+      "price": 5820.0,
       "dayChangePct": 0.0
     },
-    "494120": {
-      "price": 14600.0,
-      "dayChangePct": 14.78
+    "480370": {
+      "price": 1738.0,
+      "dayChangePct": 5.02
     },
-    "496070": {
-      "price": 1991.0,
-      "dayChangePct": 0.45
+    "481070": {
+      "price": 12350.0,
+      "dayChangePct": -0.96
     },
-    "498390": {
-      "price": 1947.0,
-      "dayChangePct": 2.1
-    },
-    "0001A0": {
-      "price": 6660.0,
-      "dayChangePct": 3.1
-    },
-    "0007C0": {
-      "price": 14110.0,
-      "dayChangePct": 9.63
-    },
-    "0007J0": {
-      "price": 8460.0,
-      "dayChangePct": 4.96
-    },
-    "0008Z0": {
-      "price": 22050.0,
-      "dayChangePct": 7.82
-    },
-    "0009K0": {
-      "price": 19260.0,
-      "dayChangePct": 10.31
-    },
-    "0010V0": {
-      "price": 6430.0,
-      "dayChangePct": -0.77
-    },
-    "0011T0": {
-      "price": 4065.0,
-      "dayChangePct": 4.63
-    },
-    "0013V0": {
-      "price": 4565.0,
-      "dayChangePct": 0.88
-    },
-    "0015G0": {
-      "price": 10270.0,
-      "dayChangePct": 2.91
-    },
-    "0015N0": {
+    "482630": {
       "price": 8920.0,
       "dayChangePct": -0.89
     },
+    "483650": {
+      "price": 132300.0,
+      "dayChangePct": -0.53
+    },
+    "484120": {
+      "price": 16920.0,
+      "dayChangePct": -1.17
+    },
+    "484590": {
+      "price": 5130.0,
+      "dayChangePct": -3.21
+    },
+    "484810": {
+      "price": 9790.0,
+      "dayChangePct": 4.71
+    },
+    "486990": {
+      "price": 14680.0,
+      "dayChangePct": -1.54
+    },
+    "488280": {
+      "price": 15830.0,
+      "dayChangePct": 23.67
+    },
+    "488900": {
+      "price": 9770.0,
+      "dayChangePct": 10.9
+    },
+    "489460": {
+      "price": 18650.0,
+      "dayChangePct": -0.75
+    },
+    "489500": {
+      "price": 20750.0,
+      "dayChangePct": -3.04
+    },
+    "491000": {
+      "price": 47800.0,
+      "dayChangePct": 0.53
+    },
+    "493790": {
+      "price": 2020.0,
+      "dayChangePct": -0.25
+    },
+    "494120": {
+      "price": 14620.0,
+      "dayChangePct": -0.2
+    },
+    "496070": {
+      "price": 1987.0,
+      "dayChangePct": -0.2
+    },
+    "498390": {
+      "price": 1949.0,
+      "dayChangePct": 1.3
+    },
+    "0001A0": {
+      "price": 6620.0,
+      "dayChangePct": -1.78
+    },
+    "0007C0": {
+      "price": 14140.0,
+      "dayChangePct": 0.07
+    },
+    "0007J0": {
+      "price": 8080.0,
+      "dayChangePct": -5.39
+    },
+    "0008Z0": {
+      "price": 22050.0,
+      "dayChangePct": -1.12
+    },
+    "0009K0": {
+      "price": 18530.0,
+      "dayChangePct": -3.84
+    },
+    "0010V0": {
+      "price": 6380.0,
+      "dayChangePct": -1.85
+    },
+    "0011T0": {
+      "price": 3955.0,
+      "dayChangePct": -4.24
+    },
+    "0013V0": {
+      "price": 4545.0,
+      "dayChangePct": -0.11
+    },
+    "0015G0": {
+      "price": 10180.0,
+      "dayChangePct": -1.17
+    },
+    "0015N0": {
+      "price": 9110.0,
+      "dayChangePct": 2.36
+    },
     "0015S0": {
-      "price": 8660.0,
-      "dayChangePct": 15.16
+      "price": 8490.0,
+      "dayChangePct": -1.28
     },
     "0030R0": {
-      "price": 3125.0,
-      "dayChangePct": -8.89
+      "price": 2910.0,
+      "dayChangePct": -6.73
     },
     "0039P0": {
-      "price": 9300.0,
-      "dayChangePct": 4.14
+      "price": 10780.0,
+      "dayChangePct": 15.79
     },
     "0115H0": {
-      "price": 1994.0,
-      "dayChangePct": 0.45
+      "price": 1973.0,
+      "dayChangePct": -0.35
     },
     "0117P0": {
-      "price": 3685.0,
-      "dayChangePct": 0.96
+      "price": 3760.0,
+      "dayChangePct": 0.94
     },
     "0156T0": {
-      "price": 6590.0,
-      "dayChangePct": 3.94
+      "price": 6560.0,
+      "dayChangePct": 0.0
     }
   }
 }
